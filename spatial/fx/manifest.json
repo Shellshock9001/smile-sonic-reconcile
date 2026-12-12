@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "license": "Original project sound design",
+  "effects": {
+    "ignition": {
+      "name": "Matter Ignition \u2014 crystalline convergence",
+      "file": "fx/ignition-matter-ignition.wav",
+      "duration": 0.94,
+      "accent": 0.59,
+      "rms": 0.10705,
+      "sha256": "8382c7f196d312a1a88d49f23b1655b6cdc1fee107452875ba2ae30611bf68f8",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 1.15,
+        "air": 0.45,
+        "body": 0.12,
+        "metal": 0.35,
+        "motion": 0.2
+      }
+    },
+    "compression": {
+      "name": "Pressure Corridor \u2014 supersonic suction",
+      "file": "fx/compression-pressure-corridor.wav",
+      "duration": 0.92,
+      "accent": 0.6,
+      "rms": 0.1376,
+      "sha256": "804bbade4e9a22dab40ec5a6d6a5992dc10e0a817ecf1ce22e7d4aad1d972e18",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.42,
+        "air": 0.9,
+        "body": 0.65,
+        "metal": 0.09,
+        "motion": 0.8
+      }
+    },
+    "shear": {
+      "name": "Lateral Blade \u2014 metallic air shear",
+      "file": "fx/shear-lateral-blade.wav",
+      "duration": 1.17,
+      "accent": 0.72,
+      "rms": 0.11327,
+      "sha256": "587b0a0c601cefbf0809db4a8158e20d85e2ab825668c9ce841154ece882f2ca",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 1.25,
+        "air": 0.58,
+        "body": 0.18,
+        "metal": 0.62,
+        "motion": 0.62
+      }
+    },
+    "drop": {
+      "name": "Gravity Fall \u2014 descending pressure plunge",
+      "file": "fx/drop-gravity-fall.wav",
+      "duration": 0.88,
+      "accent": 0.49,
+      "rms": 0.14738,
+      "sha256": "1f765162db027b7955232a5cef85fe48cebc0ceaf2f2c1d4afd3433f8c188548",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.39,
+        "air": 0.78,
+        "body": 0.78,
+        "metal": 0.18,
+        "motion": 0.25
+      }
+    },
+    "orbit": {
+      "name": "Orbital Flyby \u2014 accelerating arc",
+      "file": "fx/orbit-orbital-flyby.wav",
+      "duration": 1.13,
+      "accent": 0.63,
+      "rms": 0.11553,
+      "sha256": "29376df61edbc31851b3a12c6d114ee01ddd7d7623c8ffa3086a4773f7d8c84f",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.91,
+        "air": 0.75,
+        "body": 0.28,
+        "metal": 0.28,
+        "motion": 0.95
+      }
+    },
+    "bloom": {
+      "name": "Prism Bloom \u2014 radiant expansion",
+      "file": "fx/bloom-prism-bloom.wav",
+      "duration": 1.07,
+      "accent": 0.55,
+      "rms": 0.09895,
+      "sha256": "894cc5cb41a0124ed94d3deb9a0b115ed6e87cd4c9958c5ce5c0d345f8f0cd0f",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 1.5,
+        "air": 0.44,
+        "body": 0.22,
+        "metal": 0.75,
+        "motion": 0.22
+      }
+    },
+    "thread": {
+      "name": "Fiber Thread \u2014 high velocity ribbon pass",
+      "file": "fx/thread-fiber-thread.wav",
+      "duration": 0.83,
+      "accent": 0.48,
+      "rms": 0.1019,
+      "sha256": "fa8ce2acd4e7bf8a555ec9c61db8fde14ed63e3ab454b8d3341cf1199f1ebc16",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 1.7,
+        "air": 0.54,
+        "body": 0.09,
+        "metal": 0.28,
+        "motion": 0.75
+      }
+    },
+    "fold": {
+      "name": "Liquid Chrome \u2014 slow folding metal",
+      "file": "fx/fold-liquid-chrome.wav",
+      "duration": 1.35,
+      "accent": 0.82,
+      "rms": 0.1136,
+      "sha256": "6249e22ff7b890888c6399039243630752425763873b63b01b320d2d5e9b2f55",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.68,
+        "air": 0.43,
+        "body": 0.21,
+        "metal": 0.89,
+        "motion": 0.3
+      }
+    },
+    "phase": {
+      "name": "Phase Fracture \u2014 staggered spectral slip",
+      "file": "fx/phase-phase-fracture.wav",
+      "duration": 0.86,
+      "accent": 0.48,
+      "rms": 0.11015,
+      "sha256": "04412a2bf0d53259db2201d448bac3ffedef573bd35c386e2bbf3d0e339b5bac",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 1.45,
+        "air": 0.56,
+        "body": 0.26,
+        "metal": 0.56,
+        "motion": 0.85
+      }
+    },
+    "corkscrew": {
+      "name": "Vortex Rotation \u2014 twisting cinematic sweep",
+      "file": "fx/corkscrew-vortex-rotation.wav",
+      "duration": 0.98,
+      "accent": 0.57,
+      "rms": 0.11131,
+      "sha256": "45c92a5a8201fca009e08c734aff252bbd3cf2bef1d565e8ab14967a97c6f3a0",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.83,
+        "air": 0.8,
+        "body": 0.34,
+        "metal": 0.33,
+        "motion": 0.95
+      }
+    },
+    "shockwave": {
+      "name": "Impact Front \u2014 deep pressure and debris",
+      "file": "fx/shockwave-impact-front.wav",
+      "duration": 0.93,
+      "accent": 0.44,
+      "rms": 0.13816,
+      "sha256": "c5135c98245c52acb36500a79233b8fe7a96fc7da05249b883f1d3c5280d103c",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.7,
+        "air": 0.6,
+        "body": 0.98,
+        "metal": 0.38,
+        "motion": 0.33
+      }
+    },
+    "inversion": {
+      "name": "Gravity Reversal \u2014 inverted air and metal",
+      "file": "fx/inversion-gravity-reversal.wav",
+      "duration": 1.03,
+      "accent": 0.57,
+      "rms": 0.11988,
+      "sha256": "47c5d8f30a3972526638d6e7d3db036ee0e7bbc319e1abe0571bf94453a74146",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 0.56,
+        "air": 0.77,
+        "body": 0.45,
+        "metal": 0.66,
+        "motion": 0.58
+      }
+    },
+    "dissolve": {
+      "name": "Suspended Glass \u2014 suspended particulate release",
+      "file": "fx/dissolve-suspended-glass.wav",
+      "duration": 1.44,
+      "accent": 0.91,
+      "rms": 0.10071,
+      "sha256": "e27ecb9f41601e3ecc32aef6076af591c13643b3db48f75f926b85eee7192c33",
+      "origin": "Original procedural foley; no CapCut samples",
+      "profile": {
+        "brightness": 1.38,
+        "air": 0.26,
+        "body": 0.12,
+        "metal": 0.92,
+        "motion": 0.17
+      }
+    }
+  }
+}
