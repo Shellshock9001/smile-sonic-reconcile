@@ -1,0 +1,552 @@
+{
+  "version": 2,
+  "license": "Original synthesized material, no library recordings",
+  "effects": {
+    "ignition": {
+      "name": "Genesis \u2022 electrical crystal assembly",
+      "meaning": "Ionizing charge, crystalline lattice locking, magnetic seal",
+      "duration": 1.55,
+      "accent": 0.85,
+      "parts": [
+        {
+          "id": "ionizing-charge",
+          "name": "Ionizing charge",
+          "route": "gather",
+          "file": "fx-elemental/ignition-ionizing-charge.wav",
+          "sha256": "ea835d38dbf8f949a500ab0474c3b2a9217aa96d72f863f941ea9a19cc060a91",
+          "rms": 0.047377
+        },
+        {
+          "id": "crystal-lattice-locks",
+          "name": "Crystal lattice locks",
+          "route": "scatter",
+          "file": "fx-elemental/ignition-crystal-lattice-locks.wav",
+          "sha256": "6846db40f4067951b6a08955f5978c0f5884ba15bf612fc804b0e2b499c42061",
+          "rms": 0.072013
+        },
+        {
+          "id": "magnetic-seal",
+          "name": "Magnetic seal",
+          "route": "center",
+          "file": "fx-elemental/ignition-magnetic-seal.wav",
+          "sha256": "044ae13654b967e019c52e4e805c4383ab941bd14069f68348d9a32ea9751d28",
+          "rms": 0.070118
+        }
+      ],
+      "profile": {
+        "brightness": 1.15,
+        "air": 0.45,
+        "body": 0.12,
+        "metal": 0.35,
+        "motion": 0.2
+      },
+      "sha256": "4813b6aa8b6b6424b8e91e04662606533401c6cf61873a39131f7b1370d85f72",
+      "mixRms": 0.111292,
+      "peak": 0.77
+    },
+    "corkscrew": {
+      "name": "Cyclone \u2022 rotating vortex",
+      "meaning": "Rotating blade harmonics, vortex cavitation, receding wake",
+      "duration": 1.1360416666666666,
+      "accent": 0.6240320000000001,
+      "parts": [
+        {
+          "id": "rotating-blade-harmonics",
+          "name": "Rotating blade harmonics",
+          "route": "orbit",
+          "file": "fx-elemental/corkscrew-rotating-blade-harmonics.wav",
+          "sha256": "5636babbb0641c56437718c7b49f106caf6145af7852dcea741674ec01c83841",
+          "rms": 0.089057
+        },
+        {
+          "id": "vortex-cavitation",
+          "name": "Vortex cavitation",
+          "route": "cross",
+          "file": "fx-elemental/corkscrew-vortex-cavitation.wav",
+          "sha256": "9be0e11ea2e606b5865c261173b836b3cadba6e265d1cbb8b2b55c1af4eb9960",
+          "rms": 0.069267
+        },
+        {
+          "id": "receding-spiral-wake",
+          "name": "Receding spiral wake",
+          "route": "recede",
+          "file": "fx-elemental/corkscrew-receding-spiral-wake.wav",
+          "sha256": "37fc9b992f87de71c44a3300fb8e9a48957d68488a9f3cde07bad2c85e52c708",
+          "rms": 0.039581
+        }
+      ],
+      "profile": {
+        "brightness": 0.83,
+        "air": 0.8,
+        "body": 0.34,
+        "metal": 0.33,
+        "motion": 0.95
+      },
+      "sha256": "5536fa55c43a38b23661922cc1ed28363914890a8d0b805d98da2a01e60d39b2",
+      "mixRms": 0.11897,
+      "peak": 0.77
+    },
+    "thread": {
+      "name": "Silkline \u2022 tension and fiber",
+      "meaning": "Tensioned filament vibration, moving friction contact, release",
+      "duration": 1.1902083333333333,
+      "accent": 0.6062143999999998,
+      "parts": [
+        {
+          "id": "tensioned-filament",
+          "name": "Tensioned filament",
+          "route": "thread",
+          "file": "fx-elemental/thread-tensioned-filament.wav",
+          "sha256": "0c3f216d9479b4bfdc8a63966e5bc504747e757df2a1ec2cde8707c762d91a1f",
+          "rms": 0.066012
+        },
+        {
+          "id": "traveling-fiber-friction",
+          "name": "Traveling fiber friction",
+          "route": "cross",
+          "file": "fx-elemental/thread-traveling-fiber-friction.wav",
+          "sha256": "be847fbc7bbaed3968bd2309076d58af926af502fdcfeb4bbf65243698a92278",
+          "rms": 0.041258
+        },
+        {
+          "id": "string-release",
+          "name": "String release",
+          "route": "recede",
+          "file": "fx-elemental/thread-string-release.wav",
+          "sha256": "be34545589a94e3f2cf0b27e8283c7fabcb4fbe83f3a4cf36659996a51ca2f28",
+          "rms": 0.030256
+        }
+      ],
+      "profile": {
+        "brightness": 1.7,
+        "air": 0.54,
+        "body": 0.09,
+        "metal": 0.28,
+        "motion": 0.75
+      },
+      "sha256": "dff70766f613d11211e086dfbc6dfeca44974f4085d262f7716698cc3cc37c9c",
+      "mixRms": 0.083092,
+      "peak": 0.77
+    },
+    "dissolve": {
+      "name": "Cryoglass \u2022 suspended fracture",
+      "meaning": "Brittle cracks, suspended shard resonance, fine particulate descent",
+      "duration": 2.0512083333333333,
+      "accent": 1.2560000000000002,
+      "parts": [
+        {
+          "id": "brittle-fracture-fronts",
+          "name": "Brittle fracture fronts",
+          "route": "scatter",
+          "file": "fx-elemental/dissolve-brittle-fracture-fronts.wav",
+          "sha256": "b78e771b2cee1abb025723ca12bbc9eddf752dcb96243e25e3565d776837a767",
+          "rms": 0.057513
+        },
+        {
+          "id": "suspended-shard-ringing",
+          "name": "Suspended shard ringing",
+          "route": "orbit",
+          "file": "fx-elemental/dissolve-suspended-shard-ringing.wav",
+          "sha256": "6fdd23448ec07e34dcd78d5c782cf22bd4b5b2dca95fd741fbac31a48bca233a",
+          "rms": 0.101606
+        },
+        {
+          "id": "falling-crystal-dust",
+          "name": "Falling crystal dust",
+          "route": "down",
+          "file": "fx-elemental/dissolve-falling-crystal-dust.wav",
+          "sha256": "6e5006303f3f40216e95e58b4e3042d403d7d3f67a861e9220092efb0f5cc50e",
+          "rms": 0.032591
+        }
+      ],
+      "profile": {
+        "brightness": 1.38,
+        "air": 0.26,
+        "body": 0.12,
+        "metal": 0.92,
+        "motion": 0.17
+      },
+      "sha256": "7566e289661f4cf618d6e7c108341e0ead8f935c8a6dc9e601746250e6073821",
+      "mixRms": 0.121098,
+      "peak": 0.77
+    },
+    "phase": {
+      "name": "Prismatic Rift \u2022 electrical interference",
+      "meaning": "Interference beating, staggered electrical breakdown, recombination",
+      "duration": 1.1455833333333334,
+      "accent": 0.6335840000000008,
+      "parts": [
+        {
+          "id": "interference-field",
+          "name": "Interference field",
+          "route": "cross",
+          "file": "fx-elemental/phase-interference-field.wav",
+          "sha256": "cd4bb33206c6f821e150581841bc16fd39b0f63d3cd9d2c60d9f69c4079d7f89",
+          "rms": 0.097523
+        },
+        {
+          "id": "staggered-phase-fracture",
+          "name": "Staggered phase fracture",
+          "route": "scatter",
+          "file": "fx-elemental/phase-staggered-phase-fracture.wav",
+          "sha256": "51cc5e678eb35ef945af5ef8a885343c4aef7dcf36aa4097fbf4f771e622b5a9",
+          "rms": 0.060952
+        },
+        {
+          "id": "recombination-lock",
+          "name": "Recombination lock",
+          "route": "gather",
+          "file": "fx-elemental/phase-recombination-lock.wav",
+          "sha256": "82074dbd89b3ecd45805abcc9a9c69b4b810973156b80f0e0c700aece4faba09",
+          "rms": 0.044698
+        }
+      ],
+      "profile": {
+        "brightness": 1.45,
+        "air": 0.56,
+        "body": 0.26,
+        "metal": 0.56,
+        "motion": 0.85
+      },
+      "sha256": "15fee95c6a888e7cdb608271dd835da26c865d518c2cc21e5cf689dd6e17d42a",
+      "mixRms": 0.123577,
+      "peak": 0.77
+    },
+    "compression": {
+      "name": "Vacuum Gate \u2022 imploding pressure",
+      "meaning": "Cavity suction, pressure collapse, reverse air discharge",
+      "duration": 1.1698125,
+      "accent": 0.6578047999999992,
+      "parts": [
+        {
+          "id": "cavity-vacuum",
+          "name": "Cavity vacuum",
+          "route": "inward",
+          "file": "fx-elemental/compression-cavity-vacuum.wav",
+          "sha256": "227aa0fcbf24d5d299ff4dc5932ccba46239f2e51405fa02953177dc53f3e5f3",
+          "rms": 0.054798
+        },
+        {
+          "id": "pressure-implosion",
+          "name": "Pressure implosion",
+          "route": "center",
+          "file": "fx-elemental/compression-pressure-implosion.wav",
+          "sha256": "df874adb6d67be1eb54da5b87c9ceab4ebf457e7456c1239472d30b1e42edd21",
+          "rms": 0.048571
+        },
+        {
+          "id": "air-discharge",
+          "name": "Air discharge",
+          "route": "recede",
+          "file": "fx-elemental/compression-air-discharge.wav",
+          "sha256": "9b673a76d4c89b65f0513975a9cfa262dc32e81e09f13a77585beca592b45975",
+          "rms": 0.021172
+        }
+      ],
+      "profile": {
+        "brightness": 0.42,
+        "air": 0.9,
+        "body": 0.65,
+        "metal": 0.09,
+        "motion": 0.8
+      },
+      "sha256": "eabb41fdb6f3834e09897c68c77820925b5e473efe8ecd500f0a86bd4da78286",
+      "mixRms": 0.076416,
+      "peak": 0.77
+    },
+    "shear": {
+      "name": "Obsidian \u2022 lateral metal fracture",
+      "meaning": "Metal stick-slip, edge fracture, sliding shear wake",
+      "duration": 2.0512083333333333,
+      "accent": 1.2559999999999967,
+      "parts": [
+        {
+          "id": "tensioned-metal-stick-slip",
+          "name": "Tensioned metal stick-slip",
+          "route": "cross",
+          "file": "fx-elemental/shear-tensioned-metal-stick-slip.wav",
+          "sha256": "a242c4f9be51aca2536296f463c062ef10757c312d3ae76cda37b4659e5b6d4f",
+          "rms": 0.074157
+        },
+        {
+          "id": "fracturing-metal-edge",
+          "name": "Fracturing metal edge",
+          "route": "scatter",
+          "file": "fx-elemental/shear-fracturing-metal-edge.wav",
+          "sha256": "fa73ba4d36cdb0d171877ee7d8ed5f392008b9dd5753e4c10b94fbedb3bf255e",
+          "rms": 0.050427
+        },
+        {
+          "id": "lateral-shear-wake",
+          "name": "Lateral shear wake",
+          "route": "recede",
+          "file": "fx-elemental/shear-lateral-shear-wake.wav",
+          "sha256": "2f67a98fc4001fd4b7e795dd7b4340ec4ea08153cd44b093db5640019f48c6fb",
+          "rms": 0.02373
+        }
+      ],
+      "profile": {
+        "brightness": 1.25,
+        "air": 0.58,
+        "body": 0.18,
+        "metal": 0.62,
+        "motion": 0.62
+      },
+      "sha256": "6edef0d16282014a80c917f5d40ceaf983ac6b6a08fca0efa5e0835b1a9c3bb2",
+      "mixRms": 0.091632,
+      "peak": 0.77
+    },
+    "orbit": {
+      "name": "Slingshot \u2022 orbital flyby",
+      "meaning": "Approach Doppler, rotating wake, receding field",
+      "duration": 1.1731458333333333,
+      "accent": 0.6611455999999976,
+      "parts": [
+        {
+          "id": "orbital-engine-flyby",
+          "name": "Orbital engine flyby",
+          "route": "orbit",
+          "file": "fx-elemental/orbit-orbital-engine-flyby.wav",
+          "sha256": "76ec89e845c7e6cdf9d03eb0a87858f5a0ac3609f214eb8916d565702c83f841",
+          "rms": 0.101081
+        },
+        {
+          "id": "rotating-aerodynamic-wake",
+          "name": "Rotating aerodynamic wake",
+          "route": "cross",
+          "file": "fx-elemental/orbit-rotating-aerodynamic-wake.wav",
+          "sha256": "69b49b4be49cb7d15c5a73295b21317fbcf8f1e19d00b82b700db5be2d37989b",
+          "rms": 0.049621
+        },
+        {
+          "id": "receding-distant-field",
+          "name": "Receding distant field",
+          "route": "recede",
+          "file": "fx-elemental/orbit-receding-distant-field.wav",
+          "sha256": "9156cf1a45fa1e8374dd3249883e753f07e32809202c1ca6de1a830bb0614eca",
+          "rms": 0.033081
+        }
+      ],
+      "profile": {
+        "brightness": 0.91,
+        "air": 0.75,
+        "body": 0.28,
+        "metal": 0.28,
+        "motion": 0.95
+      },
+      "sha256": "93cee0b8f28e542f65b6a0cea719e35534d22cbd366bd6fcf403af96526f45c4",
+      "mixRms": 0.117893,
+      "peak": 0.77
+    },
+    "fold": {
+      "name": "Mercury \u2022 fluid metal folding",
+      "meaning": "Viscous folding, bubble oscillation, elastic metal strain",
+      "duration": 1.8140416666666668,
+      "accent": 1.0188399999999973,
+      "parts": [
+        {
+          "id": "viscous-liquid-metal-fold",
+          "name": "Viscous liquid-metal fold",
+          "route": "gather",
+          "file": "fx-elemental/fold-viscous-liquid-metal-fold.wav",
+          "sha256": "d45ed45cdd040b3e2899e41114f86ae691dd8e812ab9aee4210770257376e4dd",
+          "rms": 0.123884
+        },
+        {
+          "id": "fluid-cavity-oscillation",
+          "name": "Fluid cavity oscillation",
+          "route": "scatter",
+          "file": "fx-elemental/fold-fluid-cavity-oscillation.wav",
+          "sha256": "0becb214cccc003d8342290df0573d5ad78a72936ceb0e5d17d0b27a22408ef4",
+          "rms": 0.095295
+        },
+        {
+          "id": "elastic-chrome-strain",
+          "name": "Elastic chrome strain",
+          "route": "cross",
+          "file": "fx-elemental/fold-elastic-chrome-strain.wav",
+          "sha256": "fbb839cc3a2105c3ac08922c0274a0366ea91379597563c269c2f529d3d768e0",
+          "rms": 0.098472
+        }
+      ],
+      "profile": {
+        "brightness": 0.68,
+        "air": 0.43,
+        "body": 0.21,
+        "metal": 0.89,
+        "motion": 0.3
+      },
+      "sha256": "b3ebe6925cde3178f57b6451cda6b74ed89a67dbc64fdb078231fed9afcfd511",
+      "mixRms": 0.188303,
+      "peak": 0.77
+    },
+    "drop": {
+      "name": "Abyss \u2022 falling mineral mass",
+      "meaning": "Gravity descent, mineral collision, granular stone scatter",
+      "duration": 1.116,
+      "accent": 0.6039967999999973,
+      "parts": [
+        {
+          "id": "gravitational-descent",
+          "name": "Gravitational descent",
+          "route": "down",
+          "file": "fx-elemental/drop-gravitational-descent.wav",
+          "sha256": "96868f7acfa68447e2fe639704bc90706cbbd0fa1f90e47ecc97b64d2dc3544d",
+          "rms": 0.097866
+        },
+        {
+          "id": "mineral-collision",
+          "name": "Mineral collision",
+          "route": "low",
+          "file": "fx-elemental/drop-mineral-collision.wav",
+          "sha256": "3f185a99d4e07d1ae725f40916677040e3e44eabc0461ef7bd41afd8ac72ccb3",
+          "rms": 0.093092
+        },
+        {
+          "id": "stone-scatter",
+          "name": "Stone scatter",
+          "route": "scatter",
+          "file": "fx-elemental/drop-stone-scatter.wav",
+          "sha256": "90584c2f040dc5a1adcefc12b412820d50ccec0e2df3481ac5a6f7a0d2f6eeb1",
+          "rms": 0.047739
+        }
+      ],
+      "profile": {
+        "brightness": 0.39,
+        "air": 0.78,
+        "body": 0.78,
+        "metal": 0.18,
+        "motion": 0.25
+      },
+      "sha256": "a5df35da6aca70378d98388f0cd0ef104c4e617176d4dd55b939f392b7b5c911",
+      "mixRms": 0.141811,
+      "peak": 0.77
+    },
+    "shockwave": {
+      "name": "Tectonic \u2022 seismic wavefront",
+      "meaning": "Pressure front, ground flexure, propagating rock fragments",
+      "duration": 1.1215833333333334,
+      "accent": 0.6095839999999981,
+      "parts": [
+        {
+          "id": "seismic-pressure-front",
+          "name": "Seismic pressure front",
+          "route": "center",
+          "file": "fx-elemental/shockwave-seismic-pressure-front.wav",
+          "sha256": "8895a8a4771a8dc17f8e6ff9af9d49b4504c296147a8c524ba5a643c6a6ea6a9",
+          "rms": 0.087973
+        },
+        {
+          "id": "ground-flexural-wave",
+          "name": "Ground flexural wave",
+          "route": "low",
+          "file": "fx-elemental/shockwave-ground-flexural-wave.wav",
+          "sha256": "bc47a8da23264d6abfcf90b1392e967fbd885f46c88e4f2fd9cb83d5db953cd4",
+          "rms": 0.048136
+        },
+        {
+          "id": "expanding-fracture-ring",
+          "name": "Expanding fracture ring",
+          "route": "scatter",
+          "file": "fx-elemental/shockwave-expanding-fracture-ring.wav",
+          "sha256": "76bc3fd10ac667c2244e8a4e6b36184370d6b8a9ae6a46be0c0dd9e881b9300d",
+          "rms": 0.029877
+        }
+      ],
+      "profile": {
+        "brightness": 0.7,
+        "air": 0.6,
+        "body": 0.98,
+        "metal": 0.38,
+        "motion": 0.33
+      },
+      "sha256": "cd01937686789439bc5c1218d0ca6918cd702bbb1b19368168523ca5661c8dd7",
+      "mixRms": 0.108645,
+      "peak": 0.77
+    },
+    "bloom": {
+      "name": "Aurora \u2022 crystalline expansion",
+      "meaning": "Radiating resonators, expanding filaments, dispersing shimmer",
+      "duration": 1.1815,
+      "accent": 0.6694975999999997,
+      "parts": [
+        {
+          "id": "radiating-crystal-resonators",
+          "name": "Radiating crystal resonators",
+          "route": "scatter",
+          "file": "fx-elemental/bloom-radiating-crystal-resonators.wav",
+          "sha256": "7e32c832d68fcb8daacd1e1768e4cd5c61c87c5d2a70908ff3d169c18a8f6578",
+          "rms": 0.111226
+        },
+        {
+          "id": "expanding-optical-filaments",
+          "name": "Expanding optical filaments",
+          "route": "gather",
+          "file": "fx-elemental/bloom-expanding-optical-filaments.wav",
+          "sha256": "3ed10883f9dc004945bda72f007fdaedc5908ddc236e9434409a71fbaa2bbd45",
+          "rms": 0.053627
+        },
+        {
+          "id": "fine-luminous-dispersion",
+          "name": "Fine luminous dispersion",
+          "route": "recede",
+          "file": "fx-elemental/bloom-fine-luminous-dispersion.wav",
+          "sha256": "53dd65000e603bb232ddc0b03a37a77e9e0ac9c148f1c880b7376fc64b37914d",
+          "rms": 0.033765
+        }
+      ],
+      "profile": {
+        "brightness": 1.5,
+        "air": 0.44,
+        "body": 0.22,
+        "metal": 0.75,
+        "motion": 0.22
+      },
+      "sha256": "4ff41b2042c51629c5497f2b966ac68246fc47e9572eb8e520a2e72a7320d6fb",
+      "mixRms": 0.127665,
+      "peak": 0.77
+    },
+    "inversion": {
+      "name": "Antigravity \u2022 reversing mass",
+      "meaning": "Upward force, reversing mechanical rotation, final gravity lock",
+      "duration": 1.1618958333333333,
+      "accent": 0.6010399999999976,
+      "parts": [
+        {
+          "id": "reversing-gravity-force",
+          "name": "Reversing gravity force",
+          "route": "up",
+          "file": "fx-elemental/inversion-reversing-gravity-force.wav",
+          "sha256": "b8cd6353ad3c2ce82a6a9e7cc0d4c113b89210294a2783ac649e84271aeac6aa",
+          "rms": 0.093649
+        },
+        {
+          "id": "mechanical-inversion",
+          "name": "Mechanical inversion",
+          "route": "orbit",
+          "file": "fx-elemental/inversion-mechanical-inversion.wav",
+          "sha256": "8e1a686ae5c27cb2afed22d191c84809ca691cdd5973a3120bac76b17cb13ffa",
+          "rms": 0.062433
+        },
+        {
+          "id": "gravity-relock",
+          "name": "Gravity relock",
+          "route": "center",
+          "file": "fx-elemental/inversion-gravity-relock.wav",
+          "sha256": "b2a99035bb99fb2e0c15a4d09a28fccf7eed5a0593708f6d1a38c6bd5b929254",
+          "rms": 0.052027
+        }
+      ],
+      "profile": {
+        "brightness": 0.56,
+        "air": 0.77,
+        "body": 0.45,
+        "metal": 0.66,
+        "motion": 0.58
+      },
+      "sha256": "7847fb9c93b2bbaaa2d6b7ce4db252a66d56aad6a823bd7eebd829d178d1afbb",
+      "mixRms": 0.124068,
+      "peak": 0.77
+    }
+  }
+}
