@@ -3,20 +3,22 @@
   "license": "Original project sound design",
   "effects": {
     "ignition": {
-      "name": "Matter Ignition \u2014 crystalline convergence",
-      "file": "fx/ignition-matter-ignition.wav",
-      "duration": 0.94,
-      "accent": 0.59,
-      "rms": 0.10705,
-      "sha256": "8382c7f196d312a1a88d49f23b1655b6cdc1fee107452875ba2ae30611bf68f8",
-      "origin": "Original procedural foley; no CapCut samples",
+      "name": "Starlight Fracture \u2014 arcane release",
+      "file": "fx/ignition-starlight-fracture.wav",
+      "duration": 1.3,
+      "accent": 0.2,
+      "rms": 0.2317,
+      "sha256": "5ea4d4925ed937239c278be58f5db041237b8bf07cd2d723d80033339d8f2875",
+      "origin": "CVLTIV8R \u2014 Magic Spell Impact and Trail Off (CC0), cropped mono edit of public HQ preview",
       "profile": {
         "brightness": 1.15,
         "air": 0.45,
         "body": 0.12,
         "metal": 0.35,
         "motion": 0.2
-      }
+      },
+      "source": "https://freesound.org/people/CVLTIV8R/sounds/817275/",
+      "license": "CC0 1.0"
     },
     "compression": {
       "name": "Pressure Corridor \u2014 supersonic suction",
